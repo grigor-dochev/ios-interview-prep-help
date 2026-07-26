@@ -1,4 +1,5 @@
 import type { Metadata } from "next";
+import Link from "next/link";
 import { SiteShell } from "../components/SiteShell";
 
 export const metadata: Metadata = {
@@ -196,7 +197,7 @@ export default function PrivacyPolicy() {
                 Interview Prep is developed and operated by Grigor Dochev. For
                 questions about this policy or the app&apos;s data handling, use
                 the reporting option described on the{" "}
-                <a href="/support">support page</a> and select
+                <Link href="/support">support page</Link> and select
                 <strong> Something else</strong>.
               </p>
             </section>

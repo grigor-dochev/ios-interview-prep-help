@@ -18,5 +18,8 @@ npm run dev
 npm run test
 ```
 
-The site is deployed with OpenAI Sites. Hosting configuration is stored in
-`.openai/hosting.json`.
+## Deployment
+
+Pushes to `main` are exported as a static site and deployed through GitHub
+Pages. The production site is available at
+`https://grigor-dochev.github.io/ios-interview-prep-help/`.
