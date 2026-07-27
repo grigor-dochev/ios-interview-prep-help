@@ -195,10 +195,11 @@ export default function PrivacyPolicy() {
               <h2>Questions or privacy requests</h2>
               <p>
                 Interview Prep is developed and operated by Grigor Dochev. For
-                questions about this policy or the app&apos;s data handling, use
-                the reporting option described on the{" "}
-                <Link href="/support">support page</Link> and select
-                <strong> Something else</strong>.
+                questions about this policy, privacy requests, or the app&apos;s
+                data handling, email{" "}
+                <a href="mailto:gdoch9@gmail.com">gdoch9@gmail.com</a>. For
+                troubleshooting and common questions, visit the{" "}
+                <Link href="/support">support page</Link>.
               </p>
             </section>
           </article>

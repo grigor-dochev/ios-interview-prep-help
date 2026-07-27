@@ -78,6 +78,21 @@ export default function Support() {
               question ID and app version, but not your profile or progress.
             </p>
           </article>
+
+          <article className="support-card wide">
+            <h2>Contact support</h2>
+            <p>
+              Still need help? Email Grigor Dochev at{" "}
+              <a href="mailto:gdoch9@gmail.com">gdoch9@gmail.com</a>. Please
+              include the app version, your iOS version, and a brief description
+              of what happened. Do not include passwords or payment information.
+            </p>
+            <div className="action-row">
+              <a className="primary-link" href="mailto:gdoch9@gmail.com">
+                Email Support
+              </a>
+            </div>
+          </article>
         </section>
 
         <section className="document" aria-labelledby="faq-title">
