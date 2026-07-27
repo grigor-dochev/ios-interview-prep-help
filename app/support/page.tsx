@@ -69,6 +69,25 @@ export default function Support() {
           </article>
 
           <article className="support-card wide">
+            <h2>CV review and Career tools</h2>
+            <ol className="steps">
+              <li>Open Career and choose Review My CV.</li>
+              <li>Import a text-based PDF or paste the CV text directly.</li>
+              <li>Add a target role and, optionally, a job description.</li>
+              <li>
+                Keep Interview Prep open while the on-device review, role match,
+                and personalized questions are prepared.
+              </li>
+            </ol>
+            <p>
+              Scanned PDFs without selectable text are not supported yet. Career
+              tools also require Apple Intelligence to be available on the
+              iPhone. Saved CVs and reviews remain local to that iPhone and can
+              be deleted from the menu beside each saved review.
+            </p>
+          </article>
+
+          <article className="support-card wide">
             <h2>Report an answer issue</h2>
             <p>
               Open the affected question, scroll to the bottom, and tap
@@ -122,6 +141,16 @@ export default function Support() {
                 <p>
                   No. Full Access is a single non-consumable in-app purchase.
                   StoreKit restores it for the Apple Account that bought it.
+                </p>
+              </details>
+
+              <details>
+                <summary>Does my CV sync through iCloud?</summary>
+                <p>
+                  No. Imported CV text, job descriptions, and generated Career
+                  reviews remain locally on the iPhone where they were created.
+                  They are not included in the app&apos;s private iCloud study-data
+                  sync.
                 </p>
               </details>
 

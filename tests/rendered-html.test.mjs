@@ -28,3 +28,17 @@ for (const file of ["privacy/index.html", "support/index.html"]) {
     assert.match(html, /gdoch9@gmail\.com/);
   });
 }
+
+test("Career privacy boundary is published", async () => {
+  const privacyHTML = await readFile(
+    new URL("../out/privacy/index.html", import.meta.url),
+    "utf8",
+  );
+  const supportHTML = await readFile(
+    new URL("../out/support/index.html", import.meta.url),
+    "utf8",
+  );
+
+  assert.match(privacyHTML, /CVs, job descriptions, and Career reviews/);
+  assert.match(supportHTML, /Does my CV sync through iCloud/);
+});

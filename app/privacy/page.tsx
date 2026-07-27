@@ -50,6 +50,7 @@ export default function PrivacyPolicy() {
                 <li>No advertising or third-party analytics SDKs.</li>
                 <li>No account with the developer is required.</li>
                 <li>Question Coach conversations are processed on device.</li>
+                <li>CVs, job descriptions, and Career reviews stay on your iPhone.</li>
                 <li>Study data syncs only through your private iCloud database.</li>
               </ul>
             </section>
@@ -78,6 +79,16 @@ export default function PrivacyPolicy() {
                 send those messages to the developer.
               </p>
 
+              <h3>Career tools</h3>
+              <p>
+                If you use Career tools, the app handles the CV text you import
+                or paste, the target role and company you enter, an optional job
+                description, and the generated review and interview questions.
+                This content is stored locally on your iPhone and is not added to
+                the app&apos;s iCloud database. Interview Prep does not send it to
+                the developer.
+              </p>
+
               <h3>Purchases</h3>
               <p>
                 Purchases are handled by Apple through StoreKit. Interview Prep
@@ -93,6 +104,11 @@ export default function PrivacyPolicy() {
                 <li>prioritize topics and question difficulty;</li>
                 <li>display bookmarks, knowledge levels, and progress charts;</li>
                 <li>configure the private Question Coach;</li>
+                <li>
+                  review a CV, compare it with a job description, suggest
+                  evidence-based improvements, and prepare personalized interview
+                  questions;
+                </li>
                 <li>sync your profile and progress between your Apple devices;</li>
                 <li>restore access to a verified in-app purchase; and</li>
                 <li>show relevant in-app feature tips.</li>
@@ -117,7 +133,9 @@ export default function PrivacyPolicy() {
                 </li>
                 <li>
                   <strong>Foundation Models:</strong> Question Coach uses the
-                  on-device Apple Intelligence language model.
+                  on-device Apple Intelligence language model. The same on-device
+                  model powers CV review, role matching, and personalized Career
+                  practice.
                 </li>
                 <li>
                   <strong>App Store and StoreKit:</strong> Apple processes the
@@ -156,6 +174,12 @@ export default function PrivacyPolicy() {
                 can sync across your devices.
               </p>
               <p>
+                Imported CV text, optional job descriptions, and generated Career
+                reviews remain locally on the iPhone until you delete the saved
+                review from the Career tab or remove the app and its local data.
+                Deleting a Career review does not affect study progress.
+              </p>
+              <p>
                 Use <strong>Settings → Reset All Progress</strong> in Interview
                 Prep to remove bookmarks, knowledge ratings, and review history
                 from the synced database. You can also manage or delete data used
@@ -172,6 +196,7 @@ export default function PrivacyPolicy() {
                 <li>You can choose whether iCloud is enabled for the app.</li>
                 <li>You can reset study progress from the app at any time.</li>
                 <li>You can disable Apple Intelligence or avoid Question Coach.</li>
+                <li>You can delete any locally stored CV review from the Career tab.</li>
                 <li>You can choose whether to send an answer-issue report.</li>
               </ul>
               <p>

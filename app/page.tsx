@@ -17,7 +17,7 @@ export default function Home() {
           <h1 id="home-title">Help and privacy, without the fine-print fog.</h1>
           <p className="lede">
             Find practical support for the app or review exactly how your study
-            data is handled.
+            and Career data is handled.
           </p>
         </section>
 
@@ -29,8 +29,8 @@ export default function Home() {
             <span>
               <strong>Support</strong>
               <small>
-                Troubleshoot iCloud sync, Question Coach, purchases, and app
-                content.
+                Troubleshoot iCloud sync, Question Coach, Career tools,
+                purchases, and app content.
               </small>
             </span>
             <span className="arrow" aria-hidden="true">
@@ -45,8 +45,8 @@ export default function Home() {
             <span>
               <strong>Privacy Policy</strong>
               <small>
-                Understand local storage, private iCloud sync, and the on-device
-                Question Coach.
+                Understand local Career storage, private iCloud sync, and
+                on-device AI features.
               </small>
             </span>
             <span className="arrow" aria-hidden="true">
